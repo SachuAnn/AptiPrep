@@ -1,0 +1,23 @@
+:root {
+  --brand-bg: #07070a;
+  --brand-text: #f4f2f8;
+  --brand-muted: #b0aebd;
+  --brand-indigo: #5b5bff;
+  --brand-violet: #9b6bff;
+  --brand-teal: #3ee6c3;
+  --brand-lavender: #ece6ff;
+  --brand-gradient: linear-gradient(110deg, var(--brand-indigo), var(--brand-violet));
+  --brand-button: linear-gradient(108deg, #4d49cb, #7546c4);
+  --brand-button-edge: linear-gradient(110deg, #7777ff, #b991ff);
+  --brand-ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+.sparkle {
+  display: inline-block;
+  position: relative;
+  flex: none;
+  width: 22px;
+  aspect-ratio: 1;
+  background: linear-gradient(140deg, #e8deff 6%, #b59aff 44%, #7350e5 88%);
+  clip-path: polygon(50% 0%, 59% 32%, 68% 41%, 100% 50%, 68% 59%, 59% 68%, 50% 100%, 41% 68%, 32% 59%, 0% 50%, 32% 41%, 41% 32%);
+}

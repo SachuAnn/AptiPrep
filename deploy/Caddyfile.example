@@ -1,0 +1,12 @@
+# Add this block to the existing Caddyfile after reviewing its current sites.
+# Replace the hostname; leave other site blocks intact.
+aptiprep.example.com {
+    request_body {
+        max_size 11MB
+    }
+    reverse_proxy 127.0.0.1:4187 {
+        # Replace client-supplied forwarding headers at this trusted boundary.
+        header_up X-Forwarded-For {remote_host}
+        header_up X-Forwarded-Proto {scheme}
+    }
+}

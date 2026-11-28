@@ -1,0 +1,7 @@
+1. What is 20% of 150?
+A) 20
+B) 25
+C) 30
+D) 35
+Answer: C
+Explanation: Multiply 150 by 0.2.

@@ -1,0 +1,22 @@
+{
+  "name": "aptiprep",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "concurrently -k -n api,web,landing -c green,cyan,magenta \"pnpm --dir server dev\" \"pnpm --dir client dev\" \"pnpm --dir landing dev\"",
+    "build": "pnpm --dir landing build && pnpm --dir client build && node scripts/copy-landing.mjs",
+    "start": "pnpm --dir server start",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate deploy",
+    "db:dev": "prisma migrate dev",
+    "db:seed": "prisma db seed",
+    "test": "node --test --test-concurrency=1 server/test/*.test.js",
+    "source": "node scripts/source.mjs"
+  },
+  "prisma": { "seed": "node prisma/seed.js" },
+  "dependencies": { "@prisma/client": "6.19.0", "bcrypt": "^6.0.0", "dotenv": "^16.6.1" },
+  "devDependencies": { "concurrently": "^9.2.1", "prisma": "6.19.0", "supertest": "^7.1.4" },
+  "packageManager": "pnpm@11.25.0"
+}
